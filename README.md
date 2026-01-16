@@ -11,10 +11,10 @@ ________________________________________
 To study the basics of Python programming language, understand the Python execution environment, install Python and Jupyter Notebook using Anaconda distribution, and explore various Python IDEs including Google Colab.
 ________________________________________
 # Objectives
-•	To understand Python features and applications
-•	To install Python and Jupyter Notebook using Anaconda
-•	To explore Python IDEs and environments
-•	To execute basic Python programs using Jupyter Notebook and Google Colab
+### •	To understand Python features and applications
+### •	To install Python and Jupyter Notebook using Anaconda
+### •	To explore Python IDEs and environments
+### •	To execute basic Python programs using Jupyter Notebook and Google Colab
 ________________________________________
 # Theory
 ## 1. Introduction to Python
