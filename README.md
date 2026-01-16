@@ -1,8 +1,8 @@
 # Introduction-to-Python
-## Name: Aditi Rathore
-## PRN: 25070123006
-## Batch: 2025-29
-## Branch: EnTC
+### Name: Aditi Rathore
+### PRN: 25070123006
+### Batch: 2025-29
+### Branch: EnTC
 # Experiment–1
 # Title
 # Introduction to Python Programming and Installation of Jupyter Notebook Using Anaconda
